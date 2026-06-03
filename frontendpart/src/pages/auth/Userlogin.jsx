@@ -33,7 +33,7 @@ const Userlogin = () => {
         <div className="text-center mb-6">
           <div className="text-5xl mb-2">🏨</div>
           <h1 className="text-3xl font-bold text-white">
-            Hostel Management
+              Login
           </h1>
           <p className="text-gray-200 text-sm mt-2">
             Sign in 

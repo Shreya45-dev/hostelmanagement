@@ -93,7 +93,7 @@ const SelectRoomPage=()=>{
             <p className="text-green-600 font-semibold">
               Available: {available}
             </p>
-            <p>Status: {room.isPaid ? "Paid ✅" : "Pending ❌"}</p>
+            <p>Status: {user?.isPaid ? "Paid ✅" : "Pending ❌"}</p>
           </div>
         </div>
 
@@ -127,7 +127,7 @@ const SelectRoomPage=()=>{
             onClick={() => navigate("/user/path")}
             className="w-1/2 border py-2 rounded-lg hover:bg-gray-100"
           >
-            Change Room
+           {user?.isPaid ? "RoomNo: " + room.roomNo : "Change Room"}
           </button>
            <button
             onClick={() => navigate("/user/path")}
